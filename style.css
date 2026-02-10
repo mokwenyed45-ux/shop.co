@@ -1,4 +1,5 @@
 body{
+    width: 100vw;
     overflow-x: hidden;
 }
 .discount-con{
@@ -188,6 +189,8 @@ justify-content: center;
 align-items: center;
 }
 
+
+
 .bigvector{
     position: relative;
     left: 1080px;
@@ -333,21 +336,13 @@ bottom: 29px;
     right: 610px;
 }
 
-
-
-
-
-
-
-
-
 .menu-con{
     display: none;
 }
 
-.new-arrivals-con{
+/* .new-arrivals-con{
    overflow-x: hidden;
-}
+} */
 
 .new-arrivals-heading-con h1{
     font-family: "FONTSPRING DEMO - Integral CF";
@@ -618,8 +613,6 @@ bottom: 30px;
 .dress-style-con{
     width: 1239px;
 height: 780px;
-top: 2417px;
-left: 100px;
 border-radius: 40px;
 angle: 0 deg;
 opacity: 1;
@@ -1130,7 +1123,7 @@ color: #00000099;
 }
 
 .footer-division-line{
-    width: 1120.0000000000048px;
+width: 1120.0000000000048px;
 height: 0px;
 angle: 0 deg;
 opacity: 1;
@@ -1594,24 +1587,24 @@ bottom: 3px;
 
 @media all and (max-width: 480px) {
 body{
-    overflow-x: hidden;
+    overflow-x:visible;
 }
 
 
 .discount-con{
 background: #000000;
-width: 330px;
-height: 24px;
+width: 343px;
+height: 20px;
 opacity: 1;
 gap: 10px;
-padding-top: 9px;
-padding-right: 47px;
-padding-bottom: 9px;
-padding-left: 47px;
 text-align: center;
-position: relative;
-right:8px ;
+padding-top: 9px;
 
+
+}
+
+.navbar-input-form-con{
+    display: none;
 }
   
 .discount-con p{
@@ -1622,8 +1615,20 @@ font-size: 12px;
 line-height: 100%;
 letter-spacing: 0%;
 color: #ffffff;
+position: relative;
+left: 8px;
 
 }
+
+.menu-con{
+    display: block;
+}
+
+.search-icon-con{
+    display: block;
+}
+
+
 
 .discount-con p span{
 font-family: "Satoshi";
@@ -1668,8 +1673,10 @@ vertical-align: middle;
 
 .shop-co-pageone-navbar-con{
     display: flex;
-    margin-top: 30px;
+    position: relative;
+    margin-left: -40px;
     gap: 15px;
+    bottom: 13px;
 }
 
 .navbar-right-icon-con{
@@ -1689,6 +1696,7 @@ vertical-align: middle;
 
 }
 
+
 .pageone-main-content h1{
 font-family: 'Montserrat';
 font-weight: 700;
@@ -1699,6 +1707,22 @@ letter-spacing: 0%;
 vertical-align: middle;
 width: 315px;
 
+}
+
+
+
+.smallvector{
+display: none;
+}
+
+.bigvector{
+ display: none;
+}
+
+.star-vectors{
+    position: relative;
+    right: 530px;
+    bottom:110px;
 }
 
 .pageone-main-content p{
@@ -1740,25 +1764,40 @@ color: #ffffff;
 }
 
 .stats-con{
-    overflow: hidden;
+    overflow: visible;
+    display: block;
     
     
+}
+
+.destop-model{
+    display: none;
 }
 
 .division-line{
-border: 1px solid #0000001A;
-width: 0px;
+border-left: 1px solid #0000001A;
 height: 60px;
 opacity: 1;
-border-width: 1px;
-position: relative;
-bottom: 80px;
-left: 190px;
+position: absolute   ;
+left: 197px;
+top: 426px;
+
+
+
+
 
 }
 
+.division-line-two{
+    display: none;
+}
+
+.mobile-models{
+    display: block;
+}
+
 .stats-one span{
-    font-family: 'Satoshi';
+font-family: 'Satoshi';
 font-weight: 400;
 font-style: Regular;
 font-size: 18px;
@@ -1781,7 +1820,8 @@ line-height: 22px;
 letter-spacing: 0%;
 color: #00000099; 
 position: relative;
-bottom: 19px
+bottom: 19px;
+
 }
 
 .stats-three span{
@@ -1797,47 +1837,647 @@ bottom: 19px
 }
 
 .stats-one{
-    margin-left: 25px;
+margin-left: 25px;
+display: block;
 }
 
-.division-line{
-    position: relative;
-    
-}
+
 
 .stats-two{
-    position: relative;
-    left:205px;
-    bottom: 165px;
+position: relative;
+left:210px;
+bottom: 105px;
+display: block;
 }
 
 .stats-three{
     position: relative;
     bottom: 200px;
     left: 125px;
+    display: block;
+    margin-top: 110px;
 }
 
 .models-con{
-    margin-top: -210px;
-    background: #F2F0F1;
+    width: 455px;
+height: 853px;
+angle: 0 deg;
+opacity: 1;
+background: #F2F0F1;
+z-index: -1;
+position: relative;
+bottom: 750px;
+right: 30px;
 
 }
 
-.models-con img{
+.navbar-list-section{
+    display: none;
+}
+
+
+
+.mobile-models-con img{
+position: relative;
+left: 21px;
+top:528px;
+object-fit: cover;
+width: 405px;
+height: 480px;
+opacity: 1;
+
+    
+    
+    
+}
+
+.new-arrivals-con{
+    margin-top: 120px;
+}
+
+.ft-brands-con{
+width: 390px;
+height: 146px;
+opacity: 1;
+position: relative;
+background: #000000;
+display: grid;
+grid-template-columns: repeat(3,1fr);
+top: 48.5px;
+
+
+}
+
+.ver-con img{
+    width: 116.73632049560547px;
+    height: 30.254798889160156px;
+    position: absolute;
+    left: 10px;
+    top: 40px;
+}
+
+.zara-con img{
+    width: 63.8088264465332px;
+    height: 30.645444869995117px;
     position: relative;
-    left: 5px;
+top: 40px;
+}
+
+.gucci-con img{
+        width:140.38655090332031px;
+        height: 30.63835906982422px;
+        position: relative;
+        right: 80px;
+        top: 40px;
+}
+
+.prada-con img{
+    width: 127px;
+    height: 30.472089767456055px;
+    position: relative;
+    left: 120px;
+    bottom: 40px;
+
+}
+
+.klein-con img{
+    width: 134.84451293945312px;
+    height: 33.745996475219727px;
+    position: absolute;
+    left: 210px;
+    bottom: 30px;
+    
+
+
+}
+
+/* .new-arrivals-con{
+    display: block;
+    overflow-x: visible;
+} */
+
+
+
+.new-arrivals-heading-con h1{
+    width:369px;
+    font-family:'FONTSPRING DEMO - Integral CF';
+font-weight: 700;
+font-style: Bold;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+}
+
+.black-t-shirt-with-tape{
+width: 198px;
+height: 200.01356506347656px;
+opacity: 1;
+border-radius: 13.42px;
+
+}
+
+.first-item-con{
+    margin-left: -27px;
+}
+
+.main-items-con :first-child{
+    margin-left: none;
+}
+
+.first-item-con h4{
+font-family:"Montserrat";
+font-weight: 700;
+font-style: Bold;
+font-size: 12px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+width: 250px;
+
+
+}
+
+.new-arrivals-button{
+width: 358px;
+height: 46px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 62px;
+padding-top: 16px;
+padding-right: 54px;
+padding-bottom: 16px;
+padding-left: 54px;
+gap: 12px;
+border-width: 1px;
+position: absolute;
+top: 1700px;
+right: 1000px;
+margin-left: -520px;
+border: 1px solid #0000001A;
+font-family: "Satoshi";
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+
+
+
+}
+
+
+.slash-prices h1{
+font-family: "Montserrat";
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #00000066;
+position: relative;
+bottom: 32px;
+left: 60px;
+
+
+
+}
+
+.small-discount-con p{
+
+    font-family: "Satoshi";
+font-weight: 500;
+font-style: Medium;
+font-size: 19px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FF3333;
+position: relative;
+left: 4px;
+bottom: 17px;
+}
+
+.small-discount-con{
+width: 42px;
+height: 20px;
+border-radius: 62px;
+angle: 0 deg;
+opacity: 1;
+gap: 12px;
+padding-top: 6px;
+padding-right: 14px;
+padding-bottom: 6px;
+padding-left: 14px;
+background: #FF33331A;
+position: relative;
+left: 120px;
+bottom: 75px;
+}
+
+#skinny-fit{
+    position: relative;
+    right: 20px;
+}
+
+.top-selling-con{
+    overflow: visible;
+    
+}
+
+.price-logo{
+    font-size: 20px;
+}
+
+.main-items-con{
+    display: flex;
+    gap: 5px;
+}
+
+#top-selling-second-con{
+    position: relative;
+    right: 20px;
+}
+
+
+.top-selling-button{
+    width: 358px;
+height: 46px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 62px;
+padding-top: 16px;
+padding-right: 54px;
+padding-bottom: 16px;
+padding-left: 54px;
+gap: 12px;
+border-width: 1px;
+margin-left: -530px;
+border: 1px solid #0000001A;
+font-family: "Satoshi";
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+
+.dress-style-con{
+    width: 358px;
+    height: 975px;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 10px;
+
+
+}
+
+.dress-style-con h1{
+    font-size: 32px;
+    width: 246px;
+    margin-top: 40px;
+    margin-left: 56px;
+    
+    
+
+
+}
+
+
+.casual-con a img{
+display: none;
+
+
+}
+
+.casual-con{
+  background-image: url(images/casual\ mobile.svg);
+background-repeat: no-repeat;
+background-size: cover;
+width: 310px;
+height: 190px;
+}
+
+.casual-text{
+    display: none;
+
+}
+
+.Formal-con a img{
+    display: none;
+
+
+}
+
+.Formal-text{
+    display: none;
+}
+
+.Party-con a img{
+    display: none;
+}
+
+.Party-text{
+    display: none;
+}
+
+.Gym-con a img{
+    display: none;
+}
+
+.Gym-text{
+    display: none;
+}
+
+.dress-style-img-con{
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 20px;
     
 }
 
 
-.ft-brands-con{
-    width: 390px;
-height: 146px;
-opacity: 1;
-top: 951px;
-background: #000000;
+
+.Formal-con{
+  background-image: url(images/formal\ mobile.svg);
+background-repeat: no-repeat;
+background-size: cover;
+width: 310px;
+height: 190px;
+}
+
+
+.Party-con{
+  background-image: url(images/party\ mobile.svg);
+background-repeat: no-repeat;
+background-size: cover;
+width: 310px;
+height: 190px;
+}
+
+
+.Gym-con{
+  background-image: url(images/gym\ mobile.svg);
+background-repeat: no-repeat;
+background-size: cover;
+width: 310px;
+height: 190px;
+}
+
+.happy-customers-con{
+    overflow: visible;
+}
+
+.blur-left-con{
+    display: none;
+}
+
+#james-lcon{
+    display: none;
+}
+
+#alex-kcon{
+    display: none;
+}
+
+.blur-right-con{
+    display: ;
 
 }
+
+.blur-right-con{
+    display: none;
+}
+
+
+.sarah-m-con{
+width: 300px;
+height: 200px;
+border-radius: 20px;
+angle: 0 deg;
+opacity: 1;
+gap: 342px;
+padding-top: 28px;
+padding-right: 32px;
+padding-bottom: 28px;
+padding-left: 32px;
+border-width: 1px;
+border: 1px solid #0000001A;
+
+}
+
+#sarah-mcon{
+  
+ 
+}
+
+.happy-customers-comment-con{
+    display: flex;
+    gap: 0px;
+    margin-right: 40px;
+    position: unset;
+    
+}
+
+#blur-right-con{
+    display: none;
+}
+
+
+
+.cus-comment-main{
+    display: flex;
+    position: unset;
+    
+    
+}
+
+
+.happy-customers-heading-con h1{
+    font-family:'FONTSPRING DEMO - Integral CF';
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+
+.happy-c-arrows-con{
+    display: flex;
+    position: unset;
+    align-items: end;
+    gap: 14px;
+    margin-right: 20px;
+    margin-bottom: 15px;
+
+
+}
+
+.happy-c-arrows-con img{
+    width: 24px;
+    height: 24px;
+}
+
+.latest-offer-con{
+    width:358px;
+height: 283px;
+top: 3781px;
+left: 100px;
+justify-content: space-between;
+angle: 0 deg;
+opacity: 1;
+border-radius: 20px;
+padding-top: 36px;
+padding-right:0px;
+padding-bottom: 36px;
+padding-left: 22px;
+background: #000000;
+margin-top: 70px;
+margin-left: -0px;
+display: flex;
+overflow: visible;  
+flex-direction: column; 
+
+
+}
+
+.latest-offer-text-con h1{
+font-family: 'FONTSPRING DEMO - Integral CF';
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 45px;
+letter-spacing: 0%;
+color: #FFFFFF;
+width: 297px;
+height: 105px;
+angle: 0 deg;
+opacity: 1;
+
+
+
+
+
+
+}
+
+
+.footer-con{
+width: 403px;
+height: 846px;
+angle: 0 deg;
+opacity: 1;
+background: #F0F0F0;
+position: relative;
+bottom: 110px;
+right: 6px;
+z-index: -1;
+overflow-y: visible;
+overflow-x: visible;
+
+
+
+}
+
+
+.footer-main-con{
+position: unset;
+display: grid;
+grid-template-columns: repeat(2,1fr);
+gap: 10px;
+padding-top: 120px;
+    
+
+}
+
+
+.footer-col-one{
+    grid-column: 1/-1;
+}
+
+
+.footer-division-line{
+width: 358px;
+height: 0px;
+angle: 0 deg;
+opacity: 1;
+border-width: 1px;
+border: 1px solid #0000001A;
+margin-top: 20px;
+position: unset;
+
+}
+
+
+.rights-con{
+position: unset;
+display: flex;
+flex-direction: column;
+padding-right: 90px;
+    
+
+}
+
+
+.rights-con p{
+    font-family: "Satoshi";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: right;
+color: #00000099;
+position: unset;
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+.rights-con-img{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    position: unset;
+    width: 350px;
+    margin-left: -40px;
+    margin-top: -3px;
+      
+}
+
+
+
+
+
+
+
+
+
+
 
 
 }
