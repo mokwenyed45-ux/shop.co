@@ -1587,7 +1587,7 @@ bottom: 3px;
 
 @media all and (max-width: 480px) {
 body{
-    overflow-x:visible;
+    overflow-x:hidden;
 }
 
 
@@ -2459,13 +2459,13 @@ position: unset;
 
 
 .rights-con-img{
-    list-style: none;
-    display: flex;
-    gap: 10px;
-    position: unset;
-    width: 350px;
-    margin-left: -40px;
-    margin-top: -3px;
+list-style: none;
+display: flex;
+gap: 10px;
+position: unset;
+width: 350px;
+margin-left: -40px;
+margin-top: -3px;
       
 }
 
