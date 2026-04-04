@@ -165,7 +165,7 @@ letter-spacing: 0%;
 display: flex;
 padding-top: 0px;
 gap: 10px;
-
+align-items: center;
 }
 
 .shop-vector{
@@ -175,7 +175,7 @@ gap: 10px;
 
 .division-line-hero-section{
     border: 1px solid #0000001A;
-    margin-left: 20px;
+    margin-left: 60px;
     width: 89%;
 }
 
@@ -505,19 +505,381 @@ color: #000000;
 }
 
 .filter-half-con{
-    border: 1px solid red;
     width: 200px;
-    height: 1220px;
+    height: 1160px;
     padding-left: 10px;
-    padding-top: 15px;
+    padding-top: 12px;
     padding-right: 10px;
+    border-radius: 20px;
+    border: 1px solid #0000001A
 }
 
 .filter-main-con{
     display: flex;
     justify-content: space-between;
-    border: 1px solid red;
+    border-bottom:1px solid #0000001A;
     width: 190px;
+    align-items: center;
+    height: 50px;
+}
+.clothes-main-con{
+    display: flex;
+    justify-content: space-between;
+    
+
+}
+
+.price-header h4{
+font-family: "Satoshi";
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+}
+
+.price-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.price-con{
+    border-top:1px solid #0000001A;
+}
+
+.color-con{
+   border-top:1px solid #0000001A;
+   margin-top: 10px;
+    
+}
+
+
+.price-bar-con img{
+width: 200px;
+}
+
+.col-1{
+    width: 30px;
+    height: 30px;
+    background: #00C12B;
+    border: 2px solid #00000033;
+    border-radius: 50%;
+}
+
+
+.col-2{
+    width: 30px;
+    height: 30px;
+    background:  #F50606;
+    border: 1px solid #00000033;
+    border-radius: 50%;
+}
+
+.col-3{
+    width: 30px;
+    height: 30px;
+    background:  #F5DD06;
+    border: 1px solid #00000033;
+    border-radius: 50%;
+}
+
+.col-3{
+    width: 30px;
+    height: 30px;
+    background:  #F5DD06;
+    border: 1px solid #00000033;
+    border-radius: 50%;
+}
+
+.col-4{
+    width: 30px;
+    height: 30px;
+    background:  #F57906;
+    border: 1px solid #00000033;
+    border-radius: 50%;
+}
+
+.col-5{
+    width: 30px;
+    height: 30px;
+    background:  #06CAF5;
+    border: 1px solid #00000033;
+    border-radius: 50%;
+}
+
+.col-6{
+    width: 30px;
+    height: 30px;
+    background:  #063AF5;
+    border: 2px solid #00000033;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.col-7{
+    width: 30px;
+    height: 30px;
+    background:  #7D06F5;
+    border: 1px solid #00000033;
+    border-radius: 50%; 
+}
+
+.col-8{
+    width: 30px;
+    height: 30px;
+    background:  #F506A4;
+    border: 1px solid #00000033;
+    border-radius: 50%; 
+}
+
+.col-9{
+    width: 30px;
+    height: 30px;
+    background:  #FFFFFF;
+    border: 1px solid #00000033;
+    border-radius: 50%; 
+}
+
+.col-10{
+    width: 30px;
+    height: 30px;
+    background:  #000000;
+    border: 1px solid #00000033;
+    border-radius: 50%; 
+}
+
+
+
+
+
+
+
+.first-row-color{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.second-row-color{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+} 
+
+.size-button{
+font-family: "Satoshi";
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+color: #00000099;
+
+
+
+}
+
+.size-button:hover{
+    color:#ffffff;
+    background-color: #000000;
+
+}
+
+
+#XX-Small{
+width: 96px;
+height: 46px;
+box-sizing: border-box;
+
+opacity: 1;
+gap: 12px;
+border-radius: 62px;
+padding-top: 12px;
+padding-right: 0px;
+padding-bottom: 12px;
+padding-left: 0px;
+border: none;
+
+
+}
+
+#X-Small{
+width: 86px;
+height: 46px;
+box-sizing: border-box;
+
+opacity: 1;
+gap: 12px;
+border-radius: 62px;
+padding-top: 12px;
+padding-right: 0px;
+padding-bottom: 12px;
+padding-left: 0px;
+border: none;
+}
+
+#Small{
+width: 86px;
+height: 46px;
+opacity: 1;
+gap: 12px;
+border-radius: 62px;
+padding-top: 12px;
+padding-right: 0px;
+padding-bottom: 12px;
+padding-left: 0px;
+border: none; 
+margin-top: 5px;  
+}
+
+#Medium{
+width: 86px;
+height: 46px;
+
+opacity: 1;
+gap: 12px;
+border-radius: 62px;
+padding-top: 12px;
+padding-right: 0px;
+padding-bottom: 12px;
+padding-left: 0px;
+border: none;
+}
+
+#Large{
+width: 86px;
+height: 46px;
+angle: 0 deg;
+opacity: 1;
+gap: 12px;
+border-radius: 62px;
+padding-top: 12px;
+padding-right: 0px;
+padding-bottom: 12px;
+padding-left: 0px;
+border: none;
+margin-top: 5px;
+}
+#X-Large{
+width: 86px;
+height: 46px;
+angle: 0 deg;
+opacity: 1;
+gap: 12px;
+border-radius: 62px;
+padding-top: 12px;
+padding-right: 0px;
+padding-bottom: 12px;
+padding-left: 0px;
+border: none;
+}
+
+#XX-Large{
+width: 96px;
+height: 46px;
+angle: 0 deg;
+opacity: 1;
+gap: 12px;
+border-radius: 62px;
+padding-top: 12px;
+padding-right: 0px;
+padding-bottom: 12px;
+padding-left: 0px;
+border: none;
+margin-top: 5px;
+}
+
+#X3-Large{
+width: 96px;
+height: 46px;
+angle: 0 deg;
+opacity: 1;
+gap: 12px;
+border-radius: 62px;
+padding-top: 12px;
+padding-right: 0px;
+padding-bottom: 12px;
+padding-left: 0px;
+border: none;
+}
+
+#X4-Large{
+width: 96px;
+height: 46px;
+angle: 0 deg;
+opacity: 1;
+gap: 12px;
+border-radius: 62px;
+padding-top: 12px;
+padding-right: 0px;
+padding-bottom: 12px;
+padding-left: 0px;
+border: none;
+margin-top: 5px;
+
+}
+
+.all-size-con{
+    border-bottom:1px solid #0000001A ;
+    padding-bottom: 15px;
+}
+
+.price-header{
+height: 50px;
+}
+
+.arrow-up-bold{
+    width: 16px;
+    height: 16px;
+}
+
+.apply-f{
+width: 200px;
+height: 48px;
+gap: 12px;
+opacity: 1;
+border-radius: 62px;
+padding-top: 14px;
+padding-right: 54px;
+padding-bottom: 14px;
+padding-left: 54px;
+color: #000000;
+border: none;
+color: #ffffff;
+background: #000000;
+
+
+
+}
+
+
+
+.clothes-main-con p{
+font-family: "Satoshi";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+color: #00000099;
+
+
+
+}
+
+.filter-main-con h4{
+    font-family: "Satoshi";
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+
+
+
+}
+
+.filter-main-con img{
+    width: 24px;
+    height: 24px;
+
 }
 
 .first-row-p{
@@ -964,6 +1326,9 @@ justify-content: space-between;
 
 }
 
+.division-line-hero-section{
+margin-left: 20px;
+}
 
 
 
